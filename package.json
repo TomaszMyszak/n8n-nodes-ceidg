@@ -1,0 +1,22 @@
+{
+  "name": "n8n-nodes-ceidg",
+  "version": "0.1.0",
+  "description": "n8n node for CEIDG (dane.biznes.gov.pl) – list new companies",
+  "keywords": ["n8n-community-node", "ceidg", "biznes.gov.pl"],
+  "license": "MIT",
+  "author": "Tomasz / cerbIT",
+  "repository": { "type": "git", "url": "https://github.com/TomaszMyszak/n8n-nodes-ceidg.git" },
+  "engines": { "node": ">=18.0.0" },
+  "files": ["nodes"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1
+  }
+}
